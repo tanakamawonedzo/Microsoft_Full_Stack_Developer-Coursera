@@ -1,0 +1,29 @@
+Problem 1: Integers
+Problem Statement:
+Write pseudocode to create a program that determines whether a number is positive, negative, or zero. 
+Use deductive reasoning to establish the logical flow of the program.
+
+Problem 2: Senior Discount
+Problem Statement:
+Write pseudocode to create a program that checks whether a person is eligible for a senior citizen discount. 
+The program should take the person's age as input. If the age is 65 or older, print "Eligible for senior discount"; otherwise, print "Not eligible for senior discount".
+
+Problem 1: Integers
+Start
+Ask user for number
+If number is greater than 0
+    Display to user "Positive"
+Otherwise If number is less than 0
+    Display to user "Negative"
+Otherwise
+    Display to user "Zero"
+End
+
+Problem 2: Senior Discount
+Start
+Get age
+If age is greater than or equal to 65
+    Display to user "Eligible for senior discount"
+Otherwise
+    Display to user "Not eligible for senior discount"
+End
